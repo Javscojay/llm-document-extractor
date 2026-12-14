@@ -1,0 +1,6 @@
+.env
+venv/
+__pycache__/
+extracted.xlsx
+documents/*
+!documents/sample_letter.txt
