@@ -1,0 +1,6 @@
+openai
+pydantic
+python-dotenv
+openpyxl
+python-docx
+pypdf
